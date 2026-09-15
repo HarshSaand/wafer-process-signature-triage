@@ -1,5 +1,20 @@
 # WPST — Wafer Process Signature Triage
 
+## Inspect an actual output
+
+![From a wafer image to a reviewable signature](docs/output-showcase.png)
+
+Actual held-out image, temperature-scaled prediction and nearest training cases. Similarity supports inspection; neither the label nor retrieval establishes process root cause.
+
+[Open the result record](docs/output-example.json) · [Open the HTML report](docs/output-showcase.html)
+
+Reproduce the model output after installing the repository dependencies. The input image and checkpoint are bundled; the command prints prediction/retrieval JSON. The showcase adds saved split metadata and thumbnail paths.
+
+```sh
+python scripts/infer.py docs/wafer-input.jpg --checkpoint artifacts/model.pt --top-k 3
+```
+
+
 WPST is a locally runnable semiconductor-AI prototype that screens wafer-map
 defect patterns, exposes engineer-readable spatial signatures, calibrates model
 confidence, and retrieves similar known cases. It is designed as a front end to

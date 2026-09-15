@@ -1,0 +1,49 @@
+{
+  "input": {
+    "dataset_path": "Center/682743.jpg",
+    "true_label": "Center",
+    "split": "test",
+    "duplicate_group": "dup_0010"
+  },
+  "output": {
+    "prediction": "Center",
+    "confidence": 0.9341434240341187,
+    "top3": [
+      {
+        "class": "Center",
+        "probability": 0.9341434240341187
+      },
+      {
+        "class": "Donut",
+        "probability": 0.03341116011142731
+      },
+      {
+        "class": "Edge Ring",
+        "probability": 0.013143911026418209
+      }
+    ],
+    "similar_training_cases": [
+      {
+        "index": 4,
+        "label": "Center",
+        "similarity": 0.9686777170662745,
+        "path": "651816.jpg",
+        "image": "neighbor-0.jpg"
+      },
+      {
+        "index": 119,
+        "label": "Donut",
+        "similarity": 0.9557733978053052,
+        "path": "755813.jpg",
+        "image": "neighbor-1.jpg"
+      },
+      {
+        "index": 34,
+        "label": "Center",
+        "similarity": 0.9515137731180204,
+        "path": "764536.jpg",
+        "image": "neighbor-2.jpg"
+      }
+    ]
+  }
+}
