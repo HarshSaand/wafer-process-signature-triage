@@ -1,5 +1,7 @@
 # WPST — Wafer Process Signature Triage
 
+[Read the project report (PDF)](docs/PROJECT_REPORT.pdf) · [Explore the explanation and flow diagram](docs/PROJECT_REPORT.md)
+
 ## Inspect an actual output
 
 ![From a wafer image to a reviewable signature](docs/output-showcase.png)
