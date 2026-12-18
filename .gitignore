@@ -21,6 +21,8 @@ results/*
 !results/v2/**/*.json
 !results/v2/**/*.csv
 !results/v2/**/*.md
+results/v2/**/*.joblib
+results/v2/**/*.pt
 reports/rendered/
 work/
 projects/
