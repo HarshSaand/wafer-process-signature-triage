@@ -1,0 +1,157 @@
+{
+  "git_commit": "ee9c7280801e0a109f903db413f5e149d46edec8",
+  "seed": 20261218,
+  "metadata_sha256": "a99e779fad9dced2166dda11a2c1771bb4bb2f64a4a64e0a25a85709516d5bd9",
+  "random_manifest_sha256": "7e2cc9518cbc1ceb97674efcc6039d3f30048773c876b347096f5f7d7923531c",
+  "lot_disjoint_manifest_sha256": "d671209a5d3a4f3281d0bf1ab2c91abc37508bce8a44fb0df72a31f098f61e22",
+  "common_test_rows": 26708,
+  "common_test_lots": 2791,
+  "random": {
+    "counts": {
+      "test": {
+        "samples": 26708,
+        "lots": 2791,
+        "classes": {
+          "Center": 645,
+          "Donut": 83,
+          "Edge-Loc": 786,
+          "Edge-Ring": 1454,
+          "Loc": 541,
+          "Near-full": 22,
+          "Random": 132,
+          "Scratch": 182,
+          "none": 22863
+        },
+        "exact_groups": 25779
+      },
+      "train": {
+        "samples": 100152,
+        "lots": 9713,
+        "classes": {
+          "Center": 2687,
+          "Donut": 349,
+          "Edge-Loc": 3179,
+          "Edge-Ring": 6065,
+          "Loc": 2152,
+          "Near-full": 82,
+          "Random": 516,
+          "Scratch": 732,
+          "none": 84390
+        },
+        "exact_groups": 98585
+      },
+      "unused_matched": {
+        "samples": 26036,
+        "lots": 7336,
+        "classes": {
+          "Center": 421,
+          "Donut": 53,
+          "Edge-Loc": 579,
+          "Edge-Ring": 946,
+          "Loc": 467,
+          "Near-full": 29,
+          "Random": 114,
+          "Scratch": 132,
+          "none": 23295
+        },
+        "exact_groups": 25613
+      },
+      "val": {
+        "samples": 20026,
+        "lots": 7075,
+        "classes": {
+          "Center": 538,
+          "Donut": 70,
+          "Edge-Loc": 636,
+          "Edge-Ring": 1213,
+          "Loc": 430,
+          "Near-full": 16,
+          "Random": 104,
+          "Scratch": 147,
+          "none": 16872
+        },
+        "exact_groups": 19707
+      }
+    },
+    "lot_overlap": {
+      "train_val": 6757,
+      "train_test": 2298,
+      "val_test": 1630
+    }
+  },
+  "lot_disjoint": {
+    "counts": {
+      "excluded_test_lot": {
+        "samples": 26036,
+        "lots": 2451,
+        "classes": {
+          "Center": 421,
+          "Donut": 53,
+          "Edge-Loc": 579,
+          "Edge-Ring": 946,
+          "Loc": 467,
+          "Near-full": 29,
+          "Random": 114,
+          "Scratch": 132,
+          "none": 23295
+        },
+        "exact_groups": 23766
+      },
+      "test": {
+        "samples": 26708,
+        "lots": 2791,
+        "classes": {
+          "Center": 645,
+          "Donut": 83,
+          "Edge-Loc": 786,
+          "Edge-Ring": 1454,
+          "Loc": 541,
+          "Near-full": 22,
+          "Random": 132,
+          "Scratch": 182,
+          "none": 22863
+        },
+        "exact_groups": 25779
+      },
+      "train": {
+        "samples": 100152,
+        "lots": 6545,
+        "classes": {
+          "Center": 2687,
+          "Donut": 349,
+          "Edge-Loc": 3179,
+          "Edge-Ring": 6065,
+          "Loc": 2152,
+          "Near-full": 82,
+          "Random": 516,
+          "Scratch": 732,
+          "none": 84390
+        },
+        "exact_groups": 100114
+      },
+      "val": {
+        "samples": 20026,
+        "lots": 1314,
+        "classes": {
+          "Center": 538,
+          "Donut": 70,
+          "Edge-Loc": 636,
+          "Edge-Ring": 1213,
+          "Loc": 430,
+          "Near-full": 16,
+          "Random": 104,
+          "Scratch": 147,
+          "none": 16872
+        },
+        "exact_groups": 20025
+      }
+    },
+    "lot_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "lot_disjoint_excluded_test_lot_or_exact_connected": 26036,
+  "command": "python scripts/make_v2_manifests.py"
+}

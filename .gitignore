@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 .coverage
 .venv/
+.venv-ntu/
 venv/
 .idea/
 .vscode/
@@ -12,7 +13,14 @@ venv/
 # Raw third-party dataset files remain local. Processed manifests, compact model
 # artifacts, measured results, figures, and reports are intentionally versioned.
 data/raw/
-results/
+data/processed/v2/
+results/*
+!results/v1/
+!results/v1/**
+!results/v2/
+!results/v2/**/*.json
+!results/v2/**/*.csv
+!results/v2/**/*.md
 reports/rendered/
 work/
 projects/

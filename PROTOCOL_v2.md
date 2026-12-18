@@ -1,11 +1,11 @@
 # WPST v2 Experimental Protocol
 
-Status: **proposed, awaiting approval**  
+Status: **approved for execution; manifests frozen before model search**
 Branch: `v2-full-wm811k-study`  
 Protocol version: 2.0, 2026-12-18  
 Scope: full-scale WM-811K classification, split-leakage study, calibration and retrieval  
 
-No v2 data has been downloaded and no v2 model has been trained or evaluated. Values that must be established from the downloaded release are marked `[NOT MEASURED]`.
+The public release has been downloaded, audited and split. No test-set model evaluation has occurred at the time this protocol was frozen. Measured provenance and cohort values are recorded in `DATA_PROVENANCE_v2.md` and `results/v2/*.json`.
 
 ## 1. Research question and hypotheses
 
@@ -34,7 +34,7 @@ No hypothesis may be described as confirmed before the preregistered analysis is
 
 | Dataset or component | Intended use | Expected contents, to be verified | Licence or terms status | Gate |
 |---|---|---|---|---|
-| Full WM-811K / LSWMD, Kaggle mirror `qingyi/wm811k-wafer-map`, originating from MIR Lab | Primary v2 supervised and unlabelled study | 811,457 wafer maps; approximately 172,950 labelled records and 638,507 unlabelled records; fields `waferMap`, `dieSize`, `lotName`, `waferIndex`, `trainTestLabel` or misspelled equivalent, and `failureType` | **[NOT VERIFIED, BLOCKING]**. Public access and academic provenance are documented, but a clear dataset reuse licence was not visible in the reviewed sources. Kaggle terms are not a substitute for a dataset licence. | Do not download onto NTU resources or begin v2 processing until the dataset page licence/terms and original-source terms are captured in `DATA_PROVENANCE.md` and approved. |
+| Full WM-811K / LSWMD, Kaggle mirror `qingyi/wm811k-wafer-map`, originating from MIR Lab | Primary v2 supervised and unlabelled study | 811,457 wafer maps; 172,950 labelled records and 638,507 unlabelled records; fields `waferMap`, `dieSize`, `lotName`, `waferIndex`, misspelled `trianTestLabel`, and `failureType` | Kaggle API declares **CC0: Public Domain**, verified 2026-12-18. Archive and extracted-file hashes are in `DATA_PROVENANCE_v2.md`. | Passed. Raw data remains excluded from Git and will not be redistributed by this repository. |
 | Current 902-image Kaggle derivative `muhammedjunayed/wm811k-silicon-wafer-map-dataset-image` | v1 preservation only; never mixed into v2 | 902 rendered 32 by 32 JPEGs in nine folders | **[NOT VERIFIED]** in the current repo; raw files remain excluded from Git. | Preserve existing provenance and results. Do not redistribute. No new use in v2. |
 | Repository source code | Implementation | Existing and new project code | MIT, as declared by the repository | Retain third-party notices and do not imply the MIT licence covers data or weights. |
 | PyTorch, torchvision, scikit-learn and related packages | Models and evaluation | Versions to be pinned in `requirements-lock.txt` before execution | Package licences must be recorded from the exact locked versions. | Dependency lock and licence inventory required before cluster submission. |

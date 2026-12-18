@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "test": {
+      "samples": 26708,
+      "lots": 2791,
+      "classes": {
+        "Center": 645,
+        "Donut": 83,
+        "Edge-Loc": 786,
+        "Edge-Ring": 1454,
+        "Loc": 541,
+        "Near-full": 22,
+        "Random": 132,
+        "Scratch": 182,
+        "none": 22863
+      },
+      "exact_groups": 25779
+    },
+    "train": {
+      "samples": 100152,
+      "lots": 9713,
+      "classes": {
+        "Center": 2687,
+        "Donut": 349,
+        "Edge-Loc": 3179,
+        "Edge-Ring": 6065,
+        "Loc": 2152,
+        "Near-full": 82,
+        "Random": 516,
+        "Scratch": 732,
+        "none": 84390
+      },
+      "exact_groups": 98585
+    },
+    "unused_matched": {
+      "samples": 26036,
+      "lots": 7336,
+      "classes": {
+        "Center": 421,
+        "Donut": 53,
+        "Edge-Loc": 579,
+        "Edge-Ring": 946,
+        "Loc": 467,
+        "Near-full": 29,
+        "Random": 114,
+        "Scratch": 132,
+        "none": 23295
+      },
+      "exact_groups": 25613
+    },
+    "val": {
+      "samples": 20026,
+      "lots": 7075,
+      "classes": {
+        "Center": 538,
+        "Donut": 70,
+        "Edge-Loc": 636,
+        "Edge-Ring": 1213,
+        "Loc": 430,
+        "Near-full": 16,
+        "Random": 104,
+        "Scratch": 147,
+        "none": 16872
+      },
+      "exact_groups": 19707
+    }
+  },
+  "lot_overlap": {
+    "train_val": 6757,
+    "train_test": 2298,
+    "val_test": 1630
+  }
+}
