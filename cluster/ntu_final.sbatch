@@ -9,7 +9,7 @@
 #SBATCH --array=0-19%1
 #SBATCH --output=work/slurm/%x-%A_%a.out
 set -euo pipefail
-module load anaconda
+module load python312
 source .venv-ntu/bin/activate
 mkdir -p work/slurm
 models=(fusion resnet18)

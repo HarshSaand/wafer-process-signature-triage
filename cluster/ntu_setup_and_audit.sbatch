@@ -8,7 +8,7 @@
 #SBATCH --time=06:00:00
 #SBATCH --output=work/slurm/%x-%j.out
 set -euo pipefail
-module load anaconda
+module load python312
 mkdir -p work/slurm
 python -m venv .venv-ntu
 source .venv-ntu/bin/activate
