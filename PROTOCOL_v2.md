@@ -100,7 +100,9 @@ Every exclusion reason and count will be saved. No hard class may be removed bec
 
 ### 5.2 Common paired test cohort
 
-The test cohort will be selected first by assigning complete lots while optimizing class representation and the target test size. All models in both regimes will be evaluated on these identical test records. The test manifest is frozen before training and its labels are inaccessible to training, hyperparameter search, early stopping and calibration.
+The test cohort will be selected first as a fixed, class-stratified sample of wafers drawn across lots while keeping exact-duplicate groups intact. All models in both regimes will be evaluated on these identical test records. The test manifest is frozen before training and its labels are inaccessible to training, hyperparameter search, early stopping and calibration.
+
+For Regime B, every non-test wafer belonging to a lot represented in the test cohort is excluded from training and validation. For Regime A, those non-test same-lot wafers remain eligible for random train or validation assignment. This deliberate difference creates the lot-overlap condition being measured without placing the same wafer or exact duplicate group in more than one partition. The number of overlapping lots and eligible same-lot training wafers is saved.
 
 ### 5.3 Regime A: random stratified, duplicate-safe
 
@@ -113,6 +115,7 @@ The test cohort will be selected first by assigning complete lots while optimizi
 
 - `lotName` is the grouping key.
 - No lot may appear in more than one partition.
+- All non-test records from lots represented in the common test cohort are excluded from Regime B training and validation and logged as the lot-disjoint exclusion set.
 - Exact-duplicate groups remain intact. If a duplicate group spans lots, all connected lots are treated as one super-group for assignment.
 - The allocator optimizes class representation while preserving whole groups. Deviations from target counts are reported, not silently corrected by breaking groups.
 
@@ -125,6 +128,7 @@ Automated tests must establish for each manifest:
 - Regime B has zero lot overlap;
 - Regime A's lot overlap counts are explicitly recorded;
 - the two regimes have identical test row IDs;
+- Regime B has no training or validation record from a common-test lot, while Regime A's same-lot counts are explicitly recorded;
 - train and validation counts match across regimes by class, or any unavoidable difference is reported before training;
 - train and validation lot counts, class counts, map-shape distributions, die-count distributions and duplicate-group counts are saved side by side so residual cohort differences remain visible;
 - conflicting-label duplicates are absent from supervised manifests;
