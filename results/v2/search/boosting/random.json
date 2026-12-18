@@ -1,0 +1,89 @@
+{
+  "model": "boosting",
+  "regime": "random",
+  "search_seed": 314159,
+  "test_accessed": false,
+  "trials": [
+    {
+      "trial": 0,
+      "config": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30,
+        "l2_regularization": 0.1
+      },
+      "validation": {
+        "macro_f1": 0.7584249171972358,
+        "nll": 0.2224786651582161,
+        "temperature": 0.8436189889907837
+      },
+      "run": "results/v2/search/boosting/random/trial_00/run.json"
+    },
+    {
+      "trial": 1,
+      "config": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30,
+        "l2_regularization": 0.1
+      },
+      "validation": {
+        "macro_f1": 0.7677387050804413,
+        "nll": 0.18750720199089904,
+        "temperature": 0.8735361099243164
+      },
+      "run": "results/v2/search/boosting/random/trial_01/run.json"
+    },
+    {
+      "trial": 2,
+      "config": {
+        "learning_rate": 0.05,
+        "max_iter": 350,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      "validation": {
+        "macro_f1": 0.7690021775715787,
+        "nll": 0.19546451696450495,
+        "temperature": 0.8519853353500366
+      },
+      "run": "results/v2/search/boosting/random/trial_02/run.json"
+    },
+    {
+      "trial": 3,
+      "config": {
+        "learning_rate": 0.1,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      "validation": {
+        "macro_f1": 0.7659305256012664,
+        "nll": 0.21111110807297234,
+        "temperature": 0.885536253452301
+      },
+      "run": "results/v2/search/boosting/random/trial_03/run.json"
+    }
+  ],
+  "chosen": {
+    "trial": 2,
+    "config": {
+      "learning_rate": 0.05,
+      "max_iter": 350,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 50,
+      "l2_regularization": 1.0
+    },
+    "validation": {
+      "macro_f1": 0.7690021775715787,
+      "nll": 0.19546451696450495,
+      "temperature": 0.8519853353500366
+    },
+    "run": "results/v2/search/boosting/random/trial_02/run.json"
+  },
+  "command": "scripts/search_v2.py --model boosting --regime random --device cpu"
+}

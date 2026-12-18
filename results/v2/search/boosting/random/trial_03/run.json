@@ -1,0 +1,35 @@
+{
+  "git_commit": "447ed513f7155f8ed04aac368655c27e38d56a20",
+  "manifest_sha256": "7e2cc9518cbc1ceb97674efcc6039d3f30048773c876b347096f5f7d7923531c",
+  "model": "boosting",
+  "regime": "random",
+  "seed": 314159,
+  "config": {
+    "learning_rate": 0.1,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0
+  },
+  "validation": {
+    "macro_f1": 0.7659305256012664,
+    "nll": 0.21111110807297234,
+    "temperature": 0.885536253452301
+  },
+  "artifact": "results/v2/search/boosting/random/trial_03/model.joblib",
+  "artifact_sha256": "161523992bb58bf45f0a40bccca29363d7ec80d4cf5d31b8cb56ac4e58f823c8",
+  "compute": {
+    "device": "cpu",
+    "gpu_name": null,
+    "precision": "fp32",
+    "wall_seconds": 2.456669807434082,
+    "gpu_hours": 0.0,
+    "batch_size": null
+  },
+  "runtime": {
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "slurm_job_id": null
+  },
+  "command": "/Users/harshsaand/Documents/harsh_portfololio/worktrees/wafer-process-signature-triage-v2/scripts/train_v2.py --regime random --model boosting --seed 314159 --config {\"learning_rate\": 0.1, \"max_iter\": 200, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 50, \"l2_regularization\": 1.0} --output results/v2/search/boosting/random/trial_03 --device cpu --max-epochs 40 --patience 6"
+}
